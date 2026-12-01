@@ -1,0 +1,5 @@
+.env*
+*.csv
+*.dbn*
+outputs/
+__pycache__/
